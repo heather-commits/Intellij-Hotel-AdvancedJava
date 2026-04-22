@@ -23,7 +23,12 @@
   <div class="scene" id="welcome">
     <article class="content">
 
- 
+      <!-- B1b - Code to add French/English -->
+      <div>
+        <h1>French: {{welcomeMessageFrench$ | async}}</h1>
+        <h1>English: {{welcomeMessageEnglish$ | async}}</h1>
+      </div><br><br>
+
 
       <div class="row">
         <div class=""col-12>
@@ -58,7 +63,7 @@
               </div>
               </form>
 
-        
+
         </div>
       </div>
 
