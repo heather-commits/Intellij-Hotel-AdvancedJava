@@ -16,6 +16,9 @@ export class AppComponent implements OnInit {
   welcomeMessageEnglish$!: Observable<string>
   welcomeMessageFrench$!: Observable<string>
 
+  //B3b - presentation TZ
+  convertedTimes$!: Observable<string[]>;
+
   constructor(private httpClient: HttpClient) {
   }
 
@@ -35,6 +38,9 @@ export class AppComponent implements OnInit {
     // B1b - Code to print the welcome message in French and English to the FE
     this.welcomeMessageFrench$ = this.httpClient.get(this.baseURL + '/welcome?lang=fr-CA', {responseType: 'text'})
     this.welcomeMessageEnglish$ = this.httpClient.get(this.baseURL + '/welcome?lang=en-US', {responseType: 'text'})
+
+    //B3b - Code to print presentation announcement and times in different TZ to FE
+    this.convertedTimes$ = this.httpClient.get<string[]>(this.baseURL + '/time/presentation');
 
     this.roomsearch = new FormGroup({
       checkin: new FormControl(' '),

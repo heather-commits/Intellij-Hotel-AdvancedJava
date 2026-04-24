@@ -29,6 +29,14 @@
         <h1>English: {{welcomeMessageEnglish$ | async}}</h1>
       </div><br><br>
 
+      <!-- B3b - Code to add presentation with different TZ -->
+      <div class="col-12" *ngIf="convertedTimes$ | async as times" >
+        <p>You are all invited to our upcoming live presentation!</p>
+        <p>EST: {{ times[0] }}</p>
+        <p>MST: {{ times[1] }}</p>
+        <p>UTC: {{ times[2] }}</p>
+        <br><br>
+      </div>
 
       <div class="row">
         <div class=""col-12>
