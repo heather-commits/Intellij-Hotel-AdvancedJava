@@ -1,0 +1,3 @@
+TASK C3
+
+Since I’m most experienced with the Azure cloud platform, I would begin there. Azure allows you to deploy custom Docker containers without needing to set up a dedicated server. The first step would be creating the Docker container itself. Broadly speaking, this involves building the project with Maven and placing the resulting .jar file into a base image that includes a Java runtime environment. I would also need to configure the application to run on port 8080. After verifying that the container runs correctly, I would upload it to an Azure Container Registry, either using an existing one or creating a new registry. From there, I could deploy the container as an Azure Container Instance.
